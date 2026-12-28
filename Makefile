@@ -20,3 +20,4 @@ test:             ## run every test, the same way GitHub Actions does
 
 describe:         ## build the complaint reports from the clean file
 	$(PY) -m src.complaint_report
+	$(PY) -m src.charts
