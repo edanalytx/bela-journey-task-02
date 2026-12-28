@@ -12,6 +12,7 @@ BLOCKS = pd.DataFrame({'block_code': ['B1', 'B2'], 'block_name': ['Ganga Block',
 def test_ac1_category_numbers():
     row = by_category(TINY).set_index('category').loc['Water']
     assert (row['complaints'], row['still_open'], row['median_hours']) == (4, 1, 10.0)
+    assert row['closed_in_48h_pct'] == 66.7       # 2 of the 3 closed, not of all 4
 
 
 def test_ac2_rate_per_100_students():

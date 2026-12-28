@@ -15,7 +15,7 @@ def by_category(rows):
     out = pd.DataFrame({'complaints': g.size(), 'still_open': g['closed_at'].apply(lambda c: c.isna().sum()),
                         'median_hours': g['hours_to_close'].median().round(1)})
     fast = rows[rows['hours_to_close'] <= 48].groupby('category').size().reindex(out.index, fill_value=0)
-    out['closed_in_48h_pct'] = (100 * fast / out['complaints']).round(1)
+    out['closed_in_48h_pct'] = (100 * fast / g['closed_at'].count()).round(1)       # closed complaints only
     return out.reset_index()
 
 
