@@ -1,0 +1,14 @@
+{
+  "Register": {
+    "complaints_read": 1015,
+    "repeats_removed": 17,
+    "rejected": 19,
+    "kept": 979
+  },
+  "App": {
+    "complaints_read": 1313,
+    "repeats_removed": 13,
+    "rejected": 20,
+    "kept": 1280
+  }
+}
