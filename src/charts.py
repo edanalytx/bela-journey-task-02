@@ -30,9 +30,21 @@ def category_chart(categories):
     return finish(fig)
 
 
+def block_chart(blocks):
+    b = blocks.sort_values('complaints_per_100', ascending=False)
+    fig, ax = plt.subplots(figsize=(9, 5))
+    ax.bar_label(ax.bar(b['block_name'], b['complaints_per_100'], color=[MARK] + [GREY] * (len(b) - 1)), fmt='%.1f')
+    ax.set_title(f"{b['block_name'].iloc[0]} has the most complaints for its size")
+    ax.set_xlabel('Block')
+    ax.set_ylabel('Complaints per 100 students')
+    ax.tick_params(axis='x', rotation=20)
+    return finish(fig)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     category_chart(pd.read_csv(REPORTS / 'by_category.csv')).savefig(OUT / 'hours_by_category.png', dpi=120)
+    block_chart(pd.read_csv(REPORTS / 'by_block.csv')).savefig(OUT / 'complaints_by_block.png', dpi=120)
     print(f'Charts saved in {OUT}')
 
 
