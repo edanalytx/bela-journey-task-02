@@ -1,0 +1,7 @@
+complaint_no,source,raised_at,closed_at,block_code,block_name,category,hours_to_close
+C1,App,2025-08-01 08:00,2025-08-01 12:00,B1,Ganga Block,Water,4
+C2,App,2025-08-01 08:00,2025-08-01 18:00,B1,Ganga Block,Water,10
+C3,App,2025-08-01 08:00,2025-08-05 12:00,B2,Yamuna Block,Water,100
+C4,App,2025-09-20 23:30,,B2,Yamuna Block,Water,
+C5,App,2025-09-23 08:00,,B1,Ganga Block,Wi-Fi,
+C6,App,2025-09-01 08:00,2025-09-01 10:00,B1,Ganga Block,Wi-Fi,2

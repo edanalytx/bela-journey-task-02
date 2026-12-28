@@ -1,0 +1,21 @@
+complaint_no,source,raised_at,block_code,block_name,category,days_open
+HC00361,App,2025-07-15 23:25,B4,Mahanadi Block,Wi-Fi,77
+HC00400,App,2025-07-17 14:15,B7,Krishna Block,Water,75
+HC00405,Register,2025-07-17 21:30,B5,Narmada Block,Mess food,75
+HC00484,Register,2025-07-21 04:45,B8,Tapti Block,Cleaning,71
+HC00668,App,2025-07-28 20:40,B4,Mahanadi Block,Cleaning,64
+HC00677,Register,2025-07-29 07:15,B8,Tapti Block,Electricity,63
+HC00726,Register,2025-07-30 20:40,B7,Krishna Block,Water,62
+HC00788,Register,2025-08-01 23:00,B5,Narmada Block,Electricity,60
+HC00868,Register,2025-08-05 10:05,B2,Yamuna Block,Cleaning,56
+HC01083,Register,2025-08-14 10:00,B4,Mahanadi Block,Electricity,47
+HC01208,App,2025-08-18 16:10,B4,Mahanadi Block,Mess food,43
+HC01403,Register,2025-08-25 18:40,B6,Godavari Block,Mess food,36
+HC01536,Register,2025-08-31 15:35,B4,Mahanadi Block,Electricity,30
+HC01561,App,2025-09-01 21:10,B8,Tapti Block,Wi-Fi,29
+HC01915,App,2025-09-15 18:15,B8,Tapti Block,Cleaning,15
+HC01962,App,2025-09-17 15:05,B3,Kaveri Block,Electricity,13
+HC02016,Register,2025-09-19 09:40,B3,Kaveri Block,Cleaning,11
+HC02021,App,2025-09-19 13:35,B5,Narmada Block,Cleaning,11
+HC02034,App,2025-09-19 21:30,B1,Ganga Block,Water,11
+HC02053,App,2025-09-20 19:35,B8,Tapti Block,Electricity,10
